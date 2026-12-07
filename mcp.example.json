@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "command": "node",
+      "args": ["C:/absolute/path/to/Google-calender-mcp/dist/index.js"]
+    }
+  }
+}

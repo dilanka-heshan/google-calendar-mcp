@@ -1,0 +1,16 @@
+# Dependencies, build output, and npm cache
+/node_modules/
+/dist/
+/.npm-cache/
+npm-debug.log*
+
+# Local environment
+/.env
+/.env.*
+!/.env.example
+
+# Google OAuth credentials and refresh token
+/credentials.json
+**/client_secret*.json
+/token.json
+/token.json.*.tmp
